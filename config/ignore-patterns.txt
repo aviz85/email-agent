@@ -1,0 +1,26 @@
+# Ignore Patterns - Email Agent
+# Emails matching these patterns are skipped entirely
+# One pattern per line (supports * wildcard)
+
+# Automated systems
+noreply@*
+no-reply@*
+donotreply@*
+
+# Social media
+*@linkedin.com
+*@facebook.com
+*@twitter.com
+*@instagram.com
+
+# Code notifications (edit if you want PR reviews)
+*@github.com
+*@gitlab.com
+*@bitbucket.org
+
+# Marketing keywords (in subject)
+# subject:unsubscribe
+# subject:promotional
+# subject:newsletter
+
+# Add your patterns below:

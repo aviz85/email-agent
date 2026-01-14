@@ -1,0 +1,10 @@
+# VIP Contacts - Email Agent
+# Format: email|name|priority_boost
+# priority_boost: 40 (VIP), 30 (client), 20 (team)
+#
+# Example:
+# ceo@company.com|CEO Name|40
+# client@bigcorp.com|Main Client|30
+# teammate@company.com|Team Member|20
+#
+# Add your VIP contacts below:

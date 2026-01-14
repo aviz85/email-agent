@@ -1,0 +1,49 @@
+# Credentials & Secrets
+config.sh
+**/config.sh
+.env
+.env.*
+*.local
+credentials.json
+
+# API Keys
+*apikey*
+*api_key*
+*token*
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temp
+*.tmp
+*.temp
+.cache/
+
+# WAHA sessions (if local)
+.sessions/
+waha-sessions/
+
+# Claude Code internals
+.claude/cache/
+.claude/debug/
+.claude/todos/

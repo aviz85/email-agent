@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.aviz.email-agent</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>-c</string>
+        <string>cd /Users/aviz/email-agent &amp;&amp; /opt/homebrew/bin/claude -p "Process my inbox using the email-processor skill. Read unread emails from last 24 hours, analyze and prioritize them, create draft responses for urgent/high priority emails, then send me a WhatsApp summary. Follow all rules in CLAUDE.md." --dangerously-skip-permissions >> /Users/aviz/email-agent/logs/daily.log 2>&amp;1</string>
+    </array>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>7</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>HOME</key>
+        <string>/Users/aviz</string>
+    </dict>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/aviz/email-agent</string>
+
+    <key>StandardOutPath</key>
+    <string>/Users/aviz/email-agent/logs/launchd.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/aviz/email-agent/logs/launchd-error.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
